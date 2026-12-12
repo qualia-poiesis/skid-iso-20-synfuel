@@ -174,3 +174,5 @@ design:CostShape a sh:NodeShape ;
 <https://qualia.poiesis.org/entities/skid-iso-20-synfuel> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/skid-iso-20-synfuel> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/skid-iso-20-synfuel#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/skid-iso-20-synfuel#socket-stocking-aref> .
